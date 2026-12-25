@@ -30,8 +30,7 @@ const DATA = {
   ],
   // add github: "https://github.com/your-username" here
   contact: {
-    email: "surya6770737@gmail.com",
-    linkedin: "https://linkedin.com/in/surya-p-6b6aa7353",
-    resume: "assets/Resume_Surya.pdf"
+    email: "suryavec12@gmail.com",
+
   }
 };
