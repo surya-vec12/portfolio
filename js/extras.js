@@ -2,11 +2,11 @@
 const WORDS = ['java', 'python', 'compiler', 'database', 'algorithm', 'recursion', 'pointer', 'supabase'];
 let game = null;
 
-function board(){
+function board() {
   const word = [...game.word].map(c => game.tried.has(c) ? c : '_').join(' ');
   print(`${word}\nlives: ${'♥'.repeat(game.lives)}   tried: ${[...game.tried].join(' ')}`);
 }
-function guess(c){
+function guess(c) {
   if (game.tried.has(c)) return print('already tried ' + c, 'dim');
   game.tried.add(c);
   if (!game.word.includes(c)) game.lives--;
@@ -24,7 +24,7 @@ commands.hangman = () => {
   board();
 };
 commands.neofetch = () => print(
-`<span class="hi">  .---.     </span>${DATA.name.toLowerCase()}@portfolio
+  `<span class="hi">  .---.     </span>${DATA.name.toLowerCase()}@portfolio
 <span class="hi">  |o_o |    </span>---------------
 <span class="hi">  |:_/ |    </span>OS: B.Tech IT
 <span class="hi"> //   \\ \\   </span>Shell: ${DATA.skills.languages}
@@ -52,7 +52,7 @@ run = raw => {
 });
 
 // Boot screen: click or press a key to skip
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+{
   const boot = document.createElement('pre');
   boot.id = 'boot';
   document.body.appendChild(boot);
